@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Calyra Talent</title>
+<meta name="claude:search" content="One-page website for Calyra Talent, a recruiting firm that places sales managers, directors, VPs, executives and senior account managers in Southern California. A transit-map illustration shows its industry lanes converging on a single hire, followed by the lanes it covers, how a search works and a contact section. Styled like a metro diagram in white with red, blue, amber and grey lines.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#0b0d10,#f2f4f7);--soft:light-dark(#5b626c,#a8b0bb);--rule:light-dark(#e4e6ea,#262b33);--panel:light-dark(#f4f5f7,#161a21);--red:#e6261f;--blue:#0a5cff;--amber:#ffb400;--green:#00a05a;--grey:light-dark(#5a6270,#9aa3b0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.05;margin:0}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,80px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;text-decoration:none}
+.logo svg{flex:none}
+nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-weight:600;border-radius:8px}
+nav ul a:hover,nav ul a:focus-visible{background:var(--panel)}
+nav .cta{background:var(--ink);color:var(--bg)}
+nav .cta:hover,nav .cta:focus-visible{background:var(--red);color:#fff}
+@media(max-width:560px){nav ul li:not(:last-child){display:none}}
+</style>
+<nav class="band" style="padding-block:0">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Calyra Talent home">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="2" y="2" width="26" height="26" rx="13" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="15" cy="15" r="5" fill="#e6261f"/></svg>
+      Calyra Talent
+    </a>
+    <ul>
+      <li><a href="#lanes">What we place</a></li>
+      <li><a href="#process">How it works</a></li>
+      <li><a class="cta" href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<style>
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(36px,5vw,52px)}
+.hero p{font-size:17px;color:var(--soft);max-width:34em;margin:20px 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:24px;font-weight:800;text-decoration:none;border:3px solid var(--ink)}
+.btn.solid{background:var(--red);border-color:var(--red);color:#fff}
+.btn:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.map{width:100%;height:auto;display:block}
+.map text{font:600 13px Figtree,system-ui,sans-serif;fill:var(--ink)}
+.map .big{font:800 15px Figtree,system-ui,sans-serif}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero band" id="top">
+  <div class="wrap">
+    <div>
+      <h1>Sales recruiting for Southern California</h1>
+      <p>Calyra Talent finds sales talent for companies across Southern California, from senior account managers to VPs and executives. Every search is targeted, and every candidate is screened in a real conversation before you see them.</p>
+      <div class="btns">
+        <a class="btn solid" href="#contact">Start a search</a>
+        <a class="btn" href="#process">How it works</a>
+      </div>
+    </div>
+    <svg class="map" viewBox="0 0 600 390" role="img" aria-label="Transit map: four industry lines, CPG and beverage, foodservice, media and ad sales, and tech, converge at Calyra Talent and continue as one line to your hire.">
+      <g fill="none" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M24 70 H274 L378 174 H412" stroke="var(--red)"/>
+        <path d="M24 145 H339 L378 184 H412" stroke="var(--amber)"/>
+        <path d="M24 235 H339 L378 196 H412" stroke="var(--blue)"/>
+        <path d="M24 310 H274 L378 206 H412" stroke="var(--grey)"/>
+        <path d="M448 190 H560" stroke="var(--ink)" stroke-width="14"/>
+      </g>
+      <g fill="var(--bg)" stroke="var(--ink)" stroke-width="4">
+        <circle cx="130" cy="70" r="9"/><circle cx="130" cy="145" r="9"/><circle cx="130" cy="235" r="9"/><circle cx="130" cy="310" r="9"/>
+        <rect x="402" y="152" width="56" height="76" rx="28" stroke-width="6"/>
+        <circle cx="568" cy="190" r="16" stroke-width="6"/>
+      </g>
+      <circle cx="568" cy="190" r="6" fill="var(--red)"/>
+      <text x="24" y="51">CPG and beverage</text>
+      <text x="24" y="126">Foodservice</text>
+      <text x="24" y="216">Media and ad sales</text>
+      <text x="24" y="291">Tech and SaaS</text>
+      <text class="big" x="430" y="136" text-anchor="middle">Calyra Talent</text>
+      <text class="big" x="568" y="236" text-anchor="middle">Your hire</text>
+    </svg>
+  </div>
+</header>
+
+<style>
+.lanes{background:var(--panel)}
+.lanes h2,.process h2,.contact h2{font-size:clamp(30px,4vw,44px);margin-bottom:12px}
+.lead{color:var(--soft);font-size:17px;max-width:40em;margin:0 0 32px}
+.lane-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:0 48px}
+.lane{display:grid;grid-template-columns:28px minmax(0,1fr);gap:16px;padding:20px 0;border-top:1px solid var(--rule)}
+.dot{width:28px;height:28px;border-radius:50%;border:7px solid var(--c);background:var(--bg);margin-top:2px}
+.lane h3{font-size:20px;margin-bottom:6px}
+.lane p{margin:0;color:var(--soft)}
+.levels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:end;margin-top:44px}
+.lvl{display:flex;flex-direction:column;justify-content:flex-end;font-weight:800;font-size:19px}
+.lvl small{display:block;font-weight:400;font-size:15px;color:var(--soft);margin:4px 0 12px}
+.lvl i{display:block;border-radius:10px 10px 0 0;background:var(--ink)}
+.lvl:nth-child(1) i{height:36px}.lvl:nth-child(2) i{height:64px}.lvl:nth-child(3) i{height:92px}.lvl:nth-child(4) i{height:120px;background:var(--red)}
+@media(max-width:600px){
+.levels{grid-template-columns:minmax(0,1fr);gap:16px}
+.lvl i{height:12px!important;border-radius:0 8px 8px 0;order:-1;margin-bottom:8px}
+.lvl:nth-child(1) i{width:40%}.lvl:nth-child(2) i{width:60%}.lvl:nth-child(3) i{width:80%}.lvl:nth-child(4) i{width:100%}
+.lvl small{margin-bottom:0}
+}
+</style>
+<section class="lanes band" id="lanes">
+  <div class="wrap">
+    <h2>Four lanes, one focus: sales</h2>
+    <p class="lead">Every search is a sales search, so the questions on the screening call are the ones you would ask yourself: quota, territory, team size and how they got there.</p>
+    <div class="lane-list" id="laneList"></div>
+    <div class="levels" aria-label="Levels placed">
+      <div class="lvl">Sales Manager<small>Regional, district and area managers, plus key account and territory managers</small><i aria-hidden="true"></i></div>
+      <div class="lvl">Director<small>Regional, division, national account and enterprise account directors</small><i aria-hidden="true"></i></div>
+      <div class="lvl">Vice President<small>VP of Sales and heads of sales</small><i aria-hidden="true"></i></div>
+      <div class="lvl">Executive<small>Presidents, CROs and other C-suite sales leaders</small><i aria-hidden="true"></i></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.process{background:var(--ink);color:var(--bg)}
+.process .lead{color:light-dark(#c3c9d1,#4a525d)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px}
+.step{position:relative;padding-top:34px}
+.step::before{content:"";position:absolute;top:9px;left:0;right:-20px;height:8px;background:var(--c)}
+.step:last-child::before{right:0}
+.step::after{content:"";position:absolute;top:0;left:0;width:26px;height:26px;border-radius:50%;background:var(--ink);border:6px solid var(--bg)}
+.step h3{font-size:19px;margin-bottom:8px}
+.step p{margin:0;font-size:15px;color:light-dark(#c3c9d1,#4a525d)}
+.process .note{margin:32px 0 0;font-size:17px;max-width:44em}
+.process .note b{color:var(--bg)}
+@media(max-width:600px){
+.steps{grid-template-columns:minmax(0,1fr);gap:0}
+.step{padding:0 0 26px 44px}
+.step::before{top:0;bottom:0;left:9px;right:auto;width:8px;height:auto}
+.step:last-child::before{bottom:auto;height:13px}
+.step:last-child{padding-bottom:0}
+}
+</style>
+<section class="process band" id="process">
+  <div class="wrap">
+    <h2>How a search works</h2>
+    <p class="lead">A standard search is on contingency: nothing up front. A fee applies only if you hire a candidate introduced by Calyra Talent, and it is due on that candidate's start date.</p>
+    <ol class="steps" id="steps"></ol>
+    <p class="note lead"><b>Hiring for more than one seat?</b> Retained searches are available for multiple roles or a full team build, with a dedicated search plan and timeline.</p>
+  </div>
+</section>
+
+<style>
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.card{background:var(--panel);border-radius:20px;padding:clamp(20px,3vw,32px)}
+.card h3{font-size:22px;margin-bottom:10px}
+.mail{display:inline-flex;align-items:center;gap:10px;min-height:48px;font-weight:800;font-size:clamp(18px,2.4vw,24px);text-decoration:none;border-bottom:4px solid var(--red);overflow-wrap:anywhere}
+.copy{margin-top:16px;min-height:44px;padding:0 18px;border-radius:22px;border:3px solid var(--ink);background:transparent;color:var(--ink);font:800 15px Figtree,system-ui,sans-serif;cursor:pointer}
+.copy:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.card ul{margin:12px 0 0;padding-left:20px;color:var(--soft)}
+.card li{margin:6px 0}
+@media(max-width:820px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="contact band" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Have a sales role open?</h2>
+      <p class="lead">Send the role and a brief on what you're looking for. You'll get a straight answer on whether it's a search Calyra Talent can fill.</p>
+      <a class="mail" id="mail" href="mailto:hello@calyratalent.com">hello@calyratalent.com</a><br>
+      <button class="copy" id="copyBtn" type="button">Copy email</button>
+    </div>
+    <div class="card">
+      <h3>Helpful to include</h3>
+      <ul>
+        <li>The job description</li>
+        <li>Title, location and whether it's on-site, hybrid or remote</li>
+        <li>Base salary range and bonus or commission structure</li>
+        <li>Team size and who the role reports to</li>
+        <li>The must-haves, and the nice-to-haves you would trade away</li>
+        <li>What your dream candidate looks like</li>
+        <li>What the last person in the seat did well, or didn't</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{border-top:8px solid var(--ink)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--soft)}
+footer b{color:var(--ink)}
+</style>
+<footer class="band" style="padding-block:28px">
+  <div class="wrap">
+    <span><b>Calyra Talent</b> · Sales recruiting · Southern California</span>
+    <span>© <span id="yr">2026</span> Calyra Talent</span>
+  </div>
+</footer>
+
+<script>
+{
+  const lanes=[
+    {c:'var(--red)',t:'CPG and beverage',d:'Grocery, convenience and club; wine, spirits and beer; brand and distributor side.'},
+    {c:'var(--amber)',t:'Foodservice',d:'Broadline and specialty distribution, manufacturers and equipment.'},
+    {c:'var(--blue)',t:'Media and ad sales',d:'Broadcast, digital, retail media, sponsorships and agency-facing sales.'},
+    {c:'var(--grey)',t:'Tech and SaaS',d:'Software and technology sales roles, including remote roles open to Southern California.'}
+  ];
+  document.getElementById('laneList').innerHTML=lanes.map(l=>`<div class="lane" style="--c:${l.c}"><span class="dot" aria-hidden="true"></span><div><h3>${l.t}</h3><p>${l.d}</p></div></div>`).join('');
+
+
+  const steps=[
+    {c:'var(--red)',t:'Brief',d:'A short call on the role, the team and what success looks like, and a simple agreement signed before the search begins.'},
+    {c:'var(--amber)',t:'Search',d:'Direct outreach to sellers and leaders who fit, not a repost of your job ad.'},
+    {c:'var(--blue)',t:'Screen',d:'Every candidate is screened on a call for experience, motivation, pay and location.'},
+    {c:'var(--green)',t:'Introduce',d:'You see candidate profiles first. Names and resumes follow once you want to meet.'},
+    {c:'var(--grey)',t:'Hire',d:'Interviews and offer on your timeline. If you hire a candidate introduced by Calyra Talent, the fee is due on their start date.'}
+  ];
+  document.getElementById('steps').innerHTML=steps.map(s=>`<li class="step" style="--c:${s.c}"><h3>${s.t}</h3><p>${s.d}</p></li>`).join('');
+
+  document.getElementById('yr').textContent=new Date().getFullYear();
+
+  const btn=document.getElementById('copyBtn');
+  btn.addEventListener('click',async()=>{
+    const v=document.getElementById('mail').textContent;
+    try{await navigator.clipboard.writeText(v);btn.textContent='Copied';}
+    catch(e){btn.textContent=v;}
+    setTimeout(()=>{btn.textContent='Copy email'},2000);
+  });
+}
+</script>
+</body>
+</html>
