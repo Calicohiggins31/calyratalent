@@ -105,15 +105,15 @@ nav .cta:hover,nav .cta:focus-visible{background:var(--red);color:#fff}
 .dot{width:28px;height:28px;border-radius:50%;border:7px solid var(--c);background:var(--bg);margin-top:2px}
 .lane h3{font-size:20px;margin-bottom:6px}
 .lane p{margin:0;color:var(--soft)}
-.levels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:end;margin-top:44px}
+.levels{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;align-items:end;margin-top:44px}
 .lvl{display:flex;flex-direction:column;justify-content:flex-end;font-weight:800;font-size:19px}
 .lvl small{display:block;font-weight:400;font-size:15px;color:var(--soft);margin:4px 0 12px}
 .lvl i{display:block;border-radius:10px 10px 0 0;background:var(--ink)}
-.lvl:nth-child(1) i{height:36px}.lvl:nth-child(2) i{height:64px}.lvl:nth-child(3) i{height:92px}.lvl:nth-child(4) i{height:120px;background:var(--red)}
+.lvl:nth-child(1) i{height:28px}.lvl:nth-child(2) i{height:52px}.lvl:nth-child(3) i{height:76px}.lvl:nth-child(4) i{height:100px}.lvl:nth-child(5) i{height:124px;background:var(--red)}
 @media(max-width:600px){
 .levels{grid-template-columns:minmax(0,1fr);gap:16px}
 .lvl i{height:12px!important;border-radius:0 8px 8px 0;order:-1;margin-bottom:8px}
-.lvl:nth-child(1) i{width:40%}.lvl:nth-child(2) i{width:60%}.lvl:nth-child(3) i{width:80%}.lvl:nth-child(4) i{width:100%}
+.lvl:nth-child(1) i{width:20%}.lvl:nth-child(2) i{width:40%}.lvl:nth-child(3) i{width:60%}.lvl:nth-child(4) i{width:80%}.lvl:nth-child(5) i{width:100%}
 .lvl small{margin-bottom:0}
 }
 </style>
@@ -123,10 +123,11 @@ nav .cta:hover,nav .cta:focus-visible{background:var(--red);color:#fff}
     <p class="lead">Every search is a sales search, so the questions on the screening call are the ones you would ask yourself: quota, territory, team size and how they got there.</p>
     <div class="lane-list" id="laneList"></div>
     <div class="levels" aria-label="Levels placed">
-      <div class="lvl">Sales Manager<small>Regional, district and area managers, plus key account and territory managers</small><i aria-hidden="true"></i></div>
-      <div class="lvl">Director<small>Regional, division, national account and enterprise account directors</small><i aria-hidden="true"></i></div>
-      <div class="lvl">Vice President<small>VP of Sales and heads of sales</small><i aria-hidden="true"></i></div>
-      <div class="lvl">Executive<small>Presidents, CROs and other C-suite sales leaders</small><i aria-hidden="true"></i></div>
+      <div class="lvl">Senior Sellers<small>Key account, territory and enterprise account managers</small><i aria-hidden="true"></i></div>
+      <div class="lvl">Sales Manager<small>Regional, district and area sales managers</small><i aria-hidden="true"></i></div>
+      <div class="lvl">Director<small>Regional, national and enterprise sales directors</small><i aria-hidden="true"></i></div>
+      <div class="lvl">VP and President<small>VPs of Sales, heads of sales and presidents</small><i aria-hidden="true"></i></div>
+      <div class="lvl">Executive<small>CROs and other C-suite sales leaders</small><i aria-hidden="true"></i></div>
     </div>
   </div>
 </section>
